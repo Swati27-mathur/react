@@ -92,7 +92,12 @@ const Card = () => {
           <option value="z-a">Z-A</option>
         </select>
       </div>
-      <button className=" bg-orange-700 font-bold">{Object.keys(addtoCart).filter((key) => addtoCart[key]).length > 0 ? (<h3>Add to cart {Object.keys(addtoCart).filter((key) => addtoCart[key]).length}</h3>) : (<h3>Add to cart </h3>)}</button>
+      <button className=" bg-orange-700 font-bold">
+      {Object.keys(addtoCart).filter((key) => addtoCart[key]).length > 0 ? 
+      (<h3>Add to cart 
+      {Object.keys(addtoCart).filter((key) => addtoCart[key]).length}</h3>) : 
+      (<h3>Add to cart </h3>)}
+      </button>
       <div className="flex">
             {category.map((item) => (
               <button

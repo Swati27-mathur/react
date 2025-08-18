@@ -12,6 +12,8 @@ import Dropdown from './Dropdown'
 import Card from './card'
 import Dynamicdropdown from './Dynamicdropdown'
 import Searching from './Searching'
+import Sorting from './Sorting'
+import Test from './Test'
 
 
 
@@ -50,6 +52,8 @@ const App = () => {
        <Route path='/card' element={<Card/>}/>
        <Route path='/dynamicdropdown' element={<Dynamicdropdown/>}/>
        <Route path= '/Searching' element= {<Searching/>}/>
+       <Route path= '/Sorting' element = {<Sorting/>}/>
+       <Route path= '/test' element = {<Test/>}/>
       </Routes>
     {/* <Footer/> */}
     </BrowserRouter>
